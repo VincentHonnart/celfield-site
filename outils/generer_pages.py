@@ -26,7 +26,7 @@ from contenu_pages import PAGES, GROUPES  # noqa: E402
 
 RACINE = os.path.join(ICI, '..', 'public')
 SITE = 'https://celfield.com'
-CSS_V = '3'
+CSS_V = '5'
 AUJOURDHUI = datetime.date.today().isoformat()
 
 COCHE = ('<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" '
@@ -39,6 +39,8 @@ IMAGES = {  # nom -> (largeur, hauteur, texte alternatif)
     'capture-prise-de-commande.webp': (1360, 850, 'Prise de commande CelField : catalogue, quantités et totaux'),
     'capture-trade.webp': (1360, 850, 'Calendrier des opérations commerciales dans CelField'),
     'capture-lecture-ia.webp': (1360, 476, "Dépôt d'un bon de commande pour lecture par l'IA dans CelField"),
+    'capture-espace-marque.webp': (1360, 850, 'Espace marque CelField : commandes reçues des agents'),
+    'capture-espace-marque-bord.webp': (1360, 850, 'Espace marque CelField : tableau de bord et commandes des agents'),
 }
 
 e = html.escape

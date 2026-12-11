@@ -286,3 +286,53 @@ footer a:hover{color:var(--mint)}
   .liens{grid-template-columns:1fr}
   .faq details{padding:0 18px}
 }
+
+
+/* ---------- MISE À JOUR 12/2026 : démo animée, espace marque, onglets, apparition ---------- */
+.hero-cols{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-cols .hero-txt{flex:1 1 470px;min-width:0}
+.hero-demo{flex:1 1 400px;min-width:0}
+.demo{position:relative;height:300px}
+.demo-pane{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;gap:11px;color:var(--ink)}
+.demo-eye{font-family:'Geist Mono',monospace;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--slate)}
+.demo-t{font-size:22px;font-weight:800}
+.demo-s{font-size:14px;color:var(--slate)}
+.demo-l{background:var(--cream);border-radius:10px;padding:11px 14px;font-size:14px;display:flex;justify-content:space-between;gap:10px}
+.demo-tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin-top:6px}
+.demo-ok{background:#E2F3E7;color:#1D6B3A;border-radius:10px;padding:14px;font-size:15px;font-weight:700}
+@keyframes d1{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+@keyframes d2{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
+@keyframes d3{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
+.d1{animation:d1 10s infinite}.d2{opacity:0;animation:d2 10s infinite}.d3{opacity:0;animation:d3 10s infinite}
+@keyframes lit{0%{opacity:0;transform:translateX(-10px)}10%,88%{opacity:1;transform:none}100%{opacity:0}}
+.lit{animation:lit 7s infinite backwards}
+.badge{display:inline-block;margin-top:16px;font-family:'Geist Mono',monospace;font-size:9.5px;letter-spacing:1.5px;text-transform:uppercase;color:#1D6B3A;background:#E2F3E7;border-radius:100px;padding:4px 10px}
+.c-new{border:2px solid var(--mint)}
+.c-new h3{margin-top:10px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cd{border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:26px 24px}
+.cd h3{font-size:18px;font-weight:800;margin-bottom:9px;color:#fff}
+.cd p{font-size:14.5px;line-height:1.65;color:rgba(255,255,255,.78)}
+.chaine{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:44px}
+.chaine-b{flex:1 1 200px;background:#fff;color:var(--ink);border-radius:18px;padding:20px 22px}
+.chaine-b b{display:block;font-size:17px;font-weight:800}
+.chaine-b span{display:block;font-size:14px;color:var(--slate);margin-top:4px}
+.chaine-m{background:var(--mint)}.chaine-m span{color:var(--ink)}
+.chaine-f{flex:0 1 90px;min-width:56px;position:relative;height:10px}
+.chaine-f::before{content:'';position:absolute;top:4px;left:0;right:0;height:2px;background:var(--fog)}
+.chaine-f i{position:absolute;top:0;width:10px;height:10px;border-radius:50%;background:var(--sun);animation:flux 2.6s linear infinite}
+@keyframes flux{0%{left:0;opacity:0}12%,88%{opacity:1}100%{left:calc(100% - 10px);opacity:0}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 18px}
+.tab{font-family:'Nunito',sans-serif;font-size:14px;font-weight:800;padding:12px 20px;border-radius:100px;cursor:pointer;border:1.5px solid var(--forest);background:transparent;color:var(--ink);transition:background .15s,color .15s}
+.tab.on{background:var(--forest);color:#fff}
+.vue{display:none}.vue.on{display:block}
+.app-tel{max-width:320px;margin:0 auto;border-radius:34px;overflow:hidden}
+.plans-3{grid-template-columns:repeat(3,1fr)}
+.plan-marque{background:var(--forest);color:#fff}
+.plan-marque .pitch,.plan-marque .price-sub{color:rgba(255,255,255,.75)}
+.plan-marque li{color:rgba(255,255,255,.85)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.rv.vu{opacity:1;transform:none}
+@media (max-width:1000px){.grid-4{grid-template-columns:1fr 1fr}.plans-3{grid-template-columns:1fr}}
+@media (max-width:760px){.grid-4{grid-template-columns:1fr}.chaine-f{flex-basis:100%;height:26px;min-width:0}.chaine-f::before{top:0;bottom:0;left:50%;right:auto;width:2px;height:auto}.chaine-f i{display:none}}
+@media (prefers-reduced-motion:reduce){.d1,.d2,.d3,.lit,.chaine-f i{animation:none}.d2,.d3{display:none}.rv{opacity:1;transform:none}}

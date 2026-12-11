@@ -21,13 +21,13 @@
 <meta name="twitter:title" content="CelField · CRM et prise de commande pour agents en pharmacie">
 <meta name="twitter:description" content="Logiciel de prise de commande et CRM pour agents commerciaux en pharmacie, parapharmacie, beauté et bien-être : portefeuille, commande hors ligne, catalogue alimenté par les marques, lecture IA des bons de commande.">
 <meta name="twitter:image" content="https://celfield.com/assets/img/partage-celfield.jpg">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://celfield.com/#organisation", "name": "CelField", "url": "https://celfield.com/", "logo": "https://celfield.com/assets/img/logo-celfield.png", "email": "contact@celfield.com"}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CelField", "applicationCategory": "BusinessApplication", "applicationSubCategory": "CRM et prise de commande", "operatingSystem": "Navigateur web (ordinateur portable, tablette)", "url": "https://celfield.com/", "inLanguage": "fr-FR", "description": "Logiciel de prise de commande et CRM pour agents commerciaux en pharmacie, parapharmacie, beauté et bien-être : portefeuille, commande hors ligne, catalogue alimenté par les marques, lecture IA des bons de commande.", "publisher": {"@id": "https://celfield.com/#organisation"}, "screenshot": "https://celfield.com/assets/img/capture-tableau-de-bord.webp", "featureList": ["Portefeuille de pharmacies et fiches clients", "Prise de commande et envoi du bon par email", "Suivi de remise des bons de commande", "Mode hors ligne", "Catalogue, ruptures et opérations alimentés par les marques", "Lecture IA des bons de commande PDF", "Suivi du chiffre d'affaires"], "offers": [{"@type": "Offer", "name": "Premier poste", "price": "40", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "40", "priceCurrency": "EUR", "unitText": "mois", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "Poste complémentaire", "price": "15", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "15", "priceCurrency": "EUR", "unitText": "mois", "valueAddedTaxIncluded": false}}]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "CelField", "url": "https://celfield.com/", "inLanguage": "fr-FR"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://celfield.com/#organisation", "name": "CelField", "url": "https://celfield.com/", "logo": "https://celfield.com/assets/img/logo-celfield.png", "email": "contact@celfield.com"}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CelField", "applicationCategory": "BusinessApplication", "applicationSubCategory": "CRM et prise de commande", "operatingSystem": "Navigateur web (ordinateur portable, tablette, téléphone)", "url": "https://celfield.com/", "inLanguage": "fr-FR", "description": "Logiciel de prise de commande et CRM pour agents commerciaux en pharmacie, parapharmacie, beauté et bien-être : portefeuille, commande hors ligne, catalogue alimenté par les marques, lecture IA des bons de commande.", "publisher": {"@id": "https://celfield.com/#organisation"}, "screenshot": "https://celfield.com/assets/img/capture-tableau-de-bord.webp", "featureList": ["Portefeuille de pharmacies et fiches clients", "Prise de commande et envoi du bon par email", "Suivi de remise des bons de commande", "Mode hors ligne", "Catalogue, ruptures et opérations alimentés par les marques", "Lecture IA des bons de commande (PDF ou photo)", "Suivi du chiffre d'affaires", "Livraisons échelonnées et précommandes", "Espace marque : réception des commandes des agents", "API de connexion ERP", "Rôle assistante et validation avant envoi", "Plusieurs sociétés dans une même instance"], "offers": [{"@type": "Offer", "name": "Premier poste", "price": "40", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "40", "priceCurrency": "EUR", "unitText": "mois", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "Poste complémentaire", "price": "15", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "15", "priceCurrency": "EUR", "unitText": "mois", "valueAddedTaxIncluded": false}}]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "CelField", "url": "https://celfield.com/", "inLanguage": "fr-FR"}]</script>
 <link rel="icon" type="image/png" sizes="128x128" href="/assets/img/icone-celfield.png">
 <link rel="apple-touch-icon" href="/assets/img/icone-celfield.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Geist+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 </head>
 <body>
 
@@ -42,7 +42,8 @@
     <div class="nav-links">
       <a href="#solutions">Solutions</a>
       <a href="#fonctions">Fonctions</a>
-      <a href="#marques">Marques</a>
+      <a href="#espace-marque">Marques</a>
+      <a href="#equipe">Équipe</a>
       <a href="#ia">IA</a>
       <a href="#apercu">Aperçu</a>
       <a href="#tarifs">Tarifs</a>
@@ -53,29 +54,50 @@
 
 <!-- ═══════════ HERO ═══════════ -->
 <header class="hero" id="top">
-  <div class="wrap">
+  <div class="wrap hero-cols">
     <div class="hero-txt">
-      <div class="hero-tag"><i></i> CRM &amp; prise de commande · Agents commerciaux en pharmacie, beauté &amp; bien-être</div>
+      <div class="hero-tag"><i></i> CRM &amp; prise de commande · Agents et marques en pharmacie, beauté &amp; bien-être</div>
       <h1>Vos pharmacies, vos commandes,<br><em>votre chiffre.</em></h1>
-      <p class="lead">CelField est le poste de travail des agents commerciaux qui vendent en officine. Portefeuille clients, catalogue tenu à jour par les marques, prise de commande et suivi du chiffre au même endroit — sur votre ordinateur portable ou votre tablette, au bureau comme chez le client. Et quand le réseau disparaît, l'application continue.</p>
+      <p class="lead">CelField est le poste de travail des agents commerciaux qui vendent en officine, et l'espace où les marques reçoivent leurs commandes. Portefeuille clients, catalogue tenu à jour par les marques, prise de commande et suivi du chiffre au même endroit — sur ordinateur, sur tablette, et bientôt sur téléphone. Et quand le réseau disparaît, l'application continue.</p>
       <div class="btns">
         <a class="btn btn-primary" href="#demo">Demander une démo
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#apercu">Voir l'application</a>
+        <a class="btn btn-ghost" href="#espace-marque">Vous êtes une marque ?</a>
       </div>
       <div class="hero-note">Le CRM terrain qui voit loin</div>
     </div>
 
-    <div style="margin-top:52px">
+    <div class="hero-demo">
       <div class="app">
         <div class="app-bar">
           <i></i><i></i><i></i>
           <div class="app-url">votre-structure.celfield.com</div>
         </div>
-        <img width="1360" height="850" fetchpriority="high" src="/assets/img/capture-tableau-de-bord.webp" alt="Tableau de bord CelField" style="display:block;width:100%;height:auto">
+        <div class="demo" aria-label="Démonstration animée : fiche pharmacie, commande, envoi">
+          <div class="demo-pane d1">
+            <div class="demo-eye">1 · La fiche pharmacie</div>
+            <div class="demo-t">Pharmacie du Centre</div>
+            <div class="demo-s">Dernière commande il y a 42 jours · 3 marques</div>
+            <div class="demo-l">Historique : 12 commandes · 8 460 € HT cette année</div>
+            <div class="demo-l">Opération en cours : 5 + 1 jusqu'au 15/12</div>
+          </div>
+          <div class="demo-pane d2">
+            <div class="demo-eye">2 · La commande</div>
+            <div class="demo-l"><span>Eau parfumée Amande 50 ml</span><b>11 + 1</b></div>
+            <div class="demo-l"><span>Baume lèvres Miel 15 ml</span><b>12</b></div>
+            <div class="demo-l"><span>Pack découverte</span><b>2</b></div>
+            <div class="demo-tot"><span>Total HT</span><span>1 284 €</span></div>
+          </div>
+          <div class="demo-pane d3">
+            <div class="demo-eye">3 · L'envoi</div>
+            <div class="demo-t">Commande envoyée</div>
+            <div class="demo-ok">Remise à la marque · confirmée</div>
+            <div class="demo-s">Copie au pharmacien · votre chiffre du mois mis à jour</div>
+          </div>
+        </div>
       </div>
-      <p class="app-cap">Capture de l'application · jeu de données de démonstration</p>
+      <p class="app-cap">Démonstration animée · données fictives</p>
     </div>
   </div>
 </header>
@@ -97,7 +119,7 @@
     </div>
     <div>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="2.4" stroke-linecap="round"><path d="M12 2l2.4 7.3h7.6l-6.2 4.5 2.4 7.2-6.2-4.5-6.2 4.5 2.4-7.2L2 9.3h7.6z"/></svg>
-      Bon de commande PDF lu par l'IA
+      Bon de commande lu par l'IA
     </div>
     <div>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="2.4" stroke-linecap="round"><path d="M3 3v18h18M7 15l4-5 3 3 5-7"/></svg>
@@ -147,7 +169,7 @@
   <div class="wrap">
     <div class="eye">02 · Ce que fait l'application</div>
     <h2 class="h2">Tout ce dont vous avez besoin,<br>dans une seule application</h2>
-    <p class="lead" style="margin-bottom:44px">Pensée pour un écran d'ordinateur portable ou de tablette : des tableaux lisibles, des colonnes qu'on balaye du regard, une saisie rapide au clavier. Rien à installer, elle s'ouvre dans le navigateur.</p>
+    <p class="lead" style="margin-bottom:44px">Pensée pour un écran d'ordinateur portable ou de tablette : des tableaux lisibles, des colonnes qu'on balaye du regard, une saisie rapide au clavier. Le format téléphone est en cours de déploiement. Rien à installer, elle s'ouvre dans le navigateur.</p>
 
     <div class="grid-3">
       <div class="c">
@@ -194,6 +216,24 @@
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4B6358" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
         <h3>Votre chiffre, en direct</h3>
         <p>CA du mois, CA de l'année, commandes des 30 derniers jours, pharmacies sans commande depuis trop longtemps. Vous suivez votre performance sans attendre le tableau de bord de fin de mois.</p>
+      </div>
+      <div class="c c-new">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4B6358" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 13h2M14 13h2M8 17h2"/></svg></div>
+        <span class="badge">Nouveau</span>
+        <h3>Les livraisons échelonnées</h3>
+        <p>Une commande, plusieurs livraisons datées : le total et le franco sont vérifiés pour chacune. Les précommandes et les packs se saisissent sur le même écran.</p>
+      </div>
+      <div class="c c-new">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4B6358" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <span class="badge">Nouveau</span>
+        <h3>Rapports et commissions</h3>
+        <p>Analyse des ventes, implantations par marque, calendrier des livraisons, commissions par marque : vos chiffres se lisent sans tableur.</p>
+      </div>
+      <div class="c c-new">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4B6358" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></div>
+        <span class="badge">En déploiement</span>
+        <h3>Sur téléphone</h3>
+        <p>Tableau de bord, fiche pharmacie et prise de commande au format téléphone, en cours d'ouverture à nos clients.</p>
       </div>
     </div>
   </div>
@@ -257,12 +297,51 @@
   </div>
 </section>
 
+<!-- ═══════════ ESPACE MARQUE ═══════════ -->
+<section id="espace-marque" class="dark">
+  <div class="wrap">
+    <div class="eye">04 · Pour les marques</div>
+    <h2 class="h2">Les commandes de vos agents arrivent chez vous,<br>prêtes à traiter</h2>
+    <p class="lead" style="margin-bottom:44px">Votre marque a son propre espace CelField. Vos agents y déposent leurs commandes, vous publiez catalogue, ruptures et opérations, et votre ERP se branche dessus.</p>
+
+    <div class="chaine">
+      <div class="chaine-b"><b>Vos agents</b><span>Saisissent chez le pharmacien</span></div>
+      <div class="chaine-f" aria-hidden="true"><i></i></div>
+      <div class="chaine-b chaine-m"><b>Votre espace marque</b><span>Vous acceptez, corrigez, suivez</span></div>
+      <div class="chaine-f" aria-hidden="true"><i style="animation-delay:1.3s"></i></div>
+      <div class="chaine-b"><b>Votre ERP ou logisticien</b><span>API, Odoo, EDI</span></div>
+    </div>
+
+    <div class="grid-4">
+      <div class="cd"><h3>Commandes reçues</h3><p>Validation, acceptation d'office ou simple information : vous choisissez agent par agent. Une commande corrigée redescend chez l'agent.</p></div>
+      <div class="cd"><h3>Référentiel à la source</h3><p>Produits, packs, conditions et opérations descendent chez tous vos agents, sans fichier à envoyer.</p></div>
+      <div class="cd"><h3>Pilotage du réseau</h3><p>Chiffre par agent et par vendeur, meilleures pharmacies, statut et suivi d'expédition de chaque commande.</p></div>
+      <div class="cd"><h3>Connexion ERP</h3><p>Une API documentée : commandes, statuts, stocks, catalogue et packs, avec une notification à chaque nouvelle commande.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ÉQUIPE ═══════════ -->
+<section id="equipe">
+  <div class="wrap">
+    <div class="eye">05 · Équipe et organisation</div>
+    <h2 class="h2">CelField suit la façon<br>dont votre agence travaille</h2>
+    <p class="lead" style="margin-bottom:44px">Un agent seul, une équipe avec assistantes, deux sociétés sous le même toit : l'organisation se règle, elle ne se contourne pas.</p>
+    <div class="grid-4">
+      <div class="c"><h3 style="margin-top:0">Rôle assistante</h3><p>Elle saisit pour les commerciaux. Si vous le souhaitez, l'administrateur valide chaque commande avant son envoi.</p></div>
+      <div class="c"><h3 style="margin-top:0">Plusieurs sociétés</h3><p>Chaque marque est rattachée à sa société : numérotation, logo et expéditeur propres, rapports et exports filtrés par société.</p></div>
+      <div class="c"><h3 style="margin-top:0">Secteur par marque</h3><p>Sur une même pharmacie, chaque commercial suit ses marques, ses commandes et son chiffre.</p></div>
+      <div class="c"><h3 style="margin-top:0">Sous-agence</h3><p>Confiez une marque à un autre agent : ses commandes vous reviennent, vous les validez et vous les envoyez.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════ 04 · IA ═══════════ -->
 <section id="ia" class="dark">
   <div class="wrap">
-    <div class="eye">04 · L'intelligence artificielle, là où elle sert</div>
+    <div class="eye">06 · L'intelligence artificielle, là où elle sert</div>
     <h2 class="h2">Le bon de commande de la pharmacie,<br>lu en quelques secondes</h2>
-    <p class="lead">La pharmacienne vous remet son bon de commande, ou vous l'envoie en PDF. Vous le déposez dans CelField : l'IA lit le document, reconnaît chaque ligne — code EAN, libellé, quantité — et remplit la commande à votre place. Vous relisez, vous corrigez si besoin, vous validez.</p>
+    <p class="lead">La pharmacienne vous remet son bon de commande, ou vous l'envoie en PDF. Vous le déposez dans CelField, en PDF ou en photo : l'IA lit le document, reconnaît chaque ligne — code EAN, libellé, quantité — et remplit la commande à votre place. Vous relisez, vous corrigez si besoin, vous validez.</p>
 
     <div class="flow">
       <div class="flow-box">
@@ -288,9 +367,9 @@
 
       <div class="flow-box win">
         <div class="flow-lbl">Ce que CelField vous rend</div>
-        <div class="line"><span>Eau parfumée Amande 50 ml<br><span class="ean">9991234500019</span></span><span class="qt">×7</span></div>
-        <div class="line"><span>Eau parfumée Musc 50 ml<br><span class="ean">9991234500026</span></span><span class="qt">×7</span></div>
-        <div class="line"><span>Baume lèvres Miel 15 ml<br><span class="ean">9991234500033</span></span><span class="qt">×12</span></div>
+        <div class="line lit" style="animation-delay:0.0s"><span>Eau parfumée Amande 50 ml<br><span class="ean">9991234500019</span></span><span class="qt">×7</span></div>
+        <div class="line lit" style="animation-delay:0.7s"><span>Eau parfumée Musc 50 ml<br><span class="ean">9991234500026</span></span><span class="qt">×7</span></div>
+        <div class="line lit" style="animation-delay:1.4s"><span>Baume lèvres Miel 15 ml<br><span class="ean">9991234500033</span></span><span class="qt">×12</span></div>
         <div style="margin-top:14px;padding-top:14px;border-top:1px solid rgba(127,193,160,.25);display:flex;justify-content:space-between;align-items:center;gap:10px">
           <span style="font-family:'Geist Mono',monospace;font-size:9.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mint)">14 lignes · livraison 12/04</span>
           <span style="font-size:17px;font-weight:800;color:#fff">1 284 € <span style="font-size:11px;color:var(--mint)">HT</span></span>
@@ -309,40 +388,67 @@
 <!-- ═══════════ 05 · APERÇU ═══════════ -->
 <section id="apercu">
   <div class="wrap">
-    <div class="eye">05 · Aperçu de l'application</div>
+    <div class="eye">07 · Aperçu de l'application</div>
     <h2 class="h2">À quoi ça ressemble</h2>
     <p class="lead">Une interface sobre, dense là où il faut, conçue pour un écran large : on voit la liste et le détail en même temps, sans naviguer à l'aveugle.</p>
 
-    <div class="shots">
-      <figure style="margin:0">
-        <figcaption class="shot-cap">Fiche pharmacie · historique des commandes</figcaption>
-        <div class="app">
-          <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
-          <img width="1360" height="850" src="/assets/img/capture-fiche-pharmacie.webp" alt="Fiche pharmacie · historique des commandes" loading="lazy" style="display:block;width:100%;height:auto">
-        </div>
-      </figure>
-      <figure style="margin:0">
-        <figcaption class="shot-cap">Prise de commande · catalogue et totaux</figcaption>
-        <div class="app">
-          <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
-          <img width="1360" height="850" src="/assets/img/capture-prise-de-commande.webp" alt="Prise de commande · catalogue et totaux" loading="lazy" style="display:block;width:100%;height:auto">
-        </div>
-      </figure>
-      <figure style="margin:0">
-        <figcaption class="shot-cap">Trade · calendrier des opérations</figcaption>
-        <div class="app">
-          <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
-          <img width="1360" height="850" src="/assets/img/capture-trade.webp" alt="Trade · calendrier des opérations" loading="lazy" style="display:block;width:100%;height:auto">
-        </div>
-      </figure>
-      <figure style="margin:0">
-        <figcaption class="shot-cap">Lecture IA · dépôt du bon de commande</figcaption>
-        <div class="app">
-          <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
-          <img width="1360" height="476" src="/assets/img/capture-lecture-ia.webp" alt="Lecture IA · dépôt du bon de commande" loading="lazy" style="display:block;width:100%;height:auto">
-        </div>
-      </figure>
+    <div class="tabs" role="tablist" aria-label="Écrans de l'application">
+      <button class="tab on" role="tab" id="tab-bord" aria-controls="vue-bord" aria-selected="true">Tableau de bord</button>
+      <button class="tab" role="tab" id="tab-fiche" aria-controls="vue-fiche" aria-selected="false">Fiche pharmacie</button>
+      <button class="tab" role="tab" id="tab-cmd" aria-controls="vue-cmd" aria-selected="false">Commande</button>
+      <button class="tab" role="tab" id="tab-trade" aria-controls="vue-trade" aria-selected="false">Trade</button>
+      <button class="tab" role="tab" id="tab-ia" aria-controls="vue-ia" aria-selected="false">Lecture IA</button>
+      <button class="tab" role="tab" id="tab-marque" aria-controls="vue-marque" aria-selected="false">Espace marque</button>
+      <button class="tab" role="tab" id="tab-tel" aria-controls="vue-tel" aria-selected="false">Téléphone</button>
     </div>
+    <figure class="vue on" id="vue-bord" role="tabpanel" aria-labelledby="tab-bord" style="margin:0">
+      <figcaption class="shot-cap">Tableau de bord · chiffre du mois et commandes récentes</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
+        <img width="1360" height="850" src="/assets/img/capture-tableau-de-bord.webp" alt="Tableau de bord · chiffre du mois et commandes récentes" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-fiche" role="tabpanel" aria-labelledby="tab-fiche" style="margin:0">
+      <figcaption class="shot-cap">Fiche pharmacie · historique des commandes</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
+        <img width="1360" height="850" src="/assets/img/capture-fiche-pharmacie.webp" alt="Fiche pharmacie · historique des commandes" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-cmd" role="tabpanel" aria-labelledby="tab-cmd" style="margin:0">
+      <figcaption class="shot-cap">Prise de commande · catalogue et totaux</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
+        <img width="1360" height="850" src="/assets/img/capture-prise-de-commande.webp" alt="Prise de commande · catalogue et totaux" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-trade" role="tabpanel" aria-labelledby="tab-trade" style="margin:0">
+      <figcaption class="shot-cap">Trade · calendrier des opérations</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
+        <img width="1360" height="850" src="/assets/img/capture-trade.webp" alt="Trade · calendrier des opérations" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-ia" role="tabpanel" aria-labelledby="tab-ia" style="margin:0">
+      <figcaption class="shot-cap">Lecture IA · dépôt du bon de commande</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-structure.celfield.com</div></div>
+        <img width="1360" height="476" src="/assets/img/capture-lecture-ia.webp" alt="Lecture IA · dépôt du bon de commande" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-marque" role="tabpanel" aria-labelledby="tab-marque" style="margin:0">
+      <figcaption class="shot-cap">Espace marque · commandes reçues des agents, à accepter ou refuser</figcaption>
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><div class="app-url">votre-marque.celfield.com</div></div>
+        <img width="1360" height="850" src="/assets/img/capture-espace-marque-bord.webp" alt="Espace marque · tableau de bord et commandes reçues des agents" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
+    <figure class="vue" id="vue-tel" role="tabpanel" aria-labelledby="tab-tel" style="margin:0">
+      <figcaption class="shot-cap">Sur téléphone · tableau de bord (en déploiement)</figcaption>
+      <div class="app app-tel">
+        <img width="390" height="844" src="/assets/img/capture-telephone.webp" alt="CelField sur téléphone · tableau de bord" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </figure>
 
     <div class="note">Captures réelles de l'application, prises sur un jeu de données de démonstration : les officines, les marques, les produits et les montants sont fictifs.</div>
   </div>
@@ -351,7 +457,7 @@
 <!-- ═══════════ 06 · DONNÉES ═══════════ -->
 <section style="background:var(--paper);border-top:1px solid rgba(0,0,0,.05);border-bottom:1px solid rgba(0,0,0,.05)">
   <div class="wrap">
-    <div class="eye">06 · Vos données</div>
+    <div class="eye">08 · Vos données</div>
     <h2 class="h2">Une base par structure, jamais mélangée</h2>
     <p class="lead" style="margin-bottom:40px">Chaque structure cliente dispose de sa propre base de données et de sa propre adresse. Vos pharmacies, vos tarifs et votre chiffre d'affaires ne transitent pas par une base commune : ils vivent chez vous, sur votre instance.</p>
     <div class="grid-3">
@@ -377,11 +483,11 @@
 <!-- ═══════════ 07 · TARIFS ═══════════ -->
 <section id="tarifs">
   <div class="wrap">
-    <div class="eye">07 · Tarifs</div>
+    <div class="eye">09 · Tarifs</div>
     <h2 class="h2">Un abonnement par poste,<br>l'IA en option</h2>
     <p class="lead" style="margin-bottom:40px">Un premier poste, puis autant de postes complémentaires que d'agents. La lecture IA des bons de commande s'ajoute poste par poste, uniquement pour ceux qui s'en servent.</p>
 
-    <div class="plans">
+    <div class="plans plans-3">
       <div class="plan best">
         <h3>Premier poste</h3>
         <div class="pitch">L'instance de votre structure et le compte du premier agent.</div>
@@ -415,6 +521,18 @@
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Vue consolidée pour le responsable</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Ajout ou retrait d'un poste à tout moment</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Option IA indépendante d'un poste à l'autre</li>
+        </ul>
+      </div>
+      <div class="plan plan-marque">
+        <h3>Espace marque</h3>
+        <div class="pitch">Votre instance de marque, reliée à vos agents.</div>
+        <div class="price"><b style="font-size:34px">Nous contacter</b></div>
+        <div class="price-sub">Tarif selon le nombre d'agents connectés</div>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Commandes de vos agents reçues en direct</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Catalogue, packs et opérations publiés à la source</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Tableau de bord par agent et par pharmacie</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FC1A0" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Connexion à votre ERP (API, Odoo, EDI)</li>
         </ul>
       </div>
     </div>
@@ -475,8 +593,8 @@
   <div class="wrap">
     <div class="grid-2" style="gap:52px;align-items:center">
       <div>
-        <div class="eye">08 · Parlons-en</div>
-        <h2 class="h2">Une démo de vingt minutes, sur vos propres pharmacies</h2>
+        <div class="eye">10 · Parlons-en</div>
+        <h2 class="h2">Une démo de quarante minutes, sur vos propres pharmacies</h2>
         <p class="lead">Dites-nous ce que vous vendez et sur quel secteur vous travaillez : on vous montre l'application avec un jeu de données proche du vôtre, et on répond aux questions concrètes — reprise de l'existant, nombre de postes, marques à connecter, délai de mise en route.</p>
         <div style="margin-top:34px;display:flex;flex-direction:column;gap:14px">
           <div style="display:flex;gap:13px;align-items:flex-start">
@@ -517,6 +635,13 @@
               <label for="f-tel">Téléphone</label>
               <input id="f-tel" name="tel" type="tel" placeholder="06 12 34 56 78">
             </div>
+          </div>
+          <div class="fgroup">
+            <label for="f-profil">Vous êtes</label>
+            <select id="f-profil" name="profil">
+              <option>Agent commercial ou agence</option>
+              <option>Marque ou laboratoire</option>
+            </select>
           </div>
           <div class="f2">
             <div class="fgroup">
@@ -654,6 +779,30 @@ document.getElementById('demo-form').addEventListener('submit', function (e) {
     bouton.disabled = false; bouton.style.opacity = '';
   });
 });
+
+/* Onglets de l'aperçu */
+(function () {
+  var tabs = document.querySelectorAll('#apercu .tab');
+  Array.prototype.forEach.call(tabs, function (t) {
+    t.addEventListener('click', function () {
+      Array.prototype.forEach.call(tabs, function (x) {
+        var on = x === t;
+        x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false');
+        document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on', on);
+      });
+    });
+  });
+})();
+
+/* Apparition des blocs au défilement (sans effet si l'utilisateur réduit les animations) */
+(function () {
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els = document.querySelectorAll('section .eye, section .h2, section .lead, .c, .cd, .plan, .chaine, .flow, .tabs, .vue, .pain, .form-card');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  Array.prototype.forEach.call(els, function (el) { el.classList.add('rv'); io.observe(el); });
+})();
 
 /* Retire le liseré rouge dès que l'utilisateur corrige */
 Array.prototype.forEach.call(document.querySelectorAll('#demo-form input'), function (el) {

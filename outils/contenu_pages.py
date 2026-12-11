@@ -462,12 +462,219 @@ faq=[
 ],
 voir_aussi=['logiciel-prise-de-commande-pharmacie', 'parapharmacie', 'lecture-ia-bon-de-commande', 'prise-de-commande-hors-ligne'],
 ),
+# ─────────────────────────────────────────────────────────────────────────────
+dict(
+slug='espace-marque-laboratoire',
+court='Espace marque et lien ERP',
+accroche="Les commandes de vos agents arrivent chez vous : vous acceptez, corrigez, et votre ERP les récupère.",
+titre='Espace marque : recevoir les commandes de vos agents et les transmettre à votre ERP | CelField',
+description="Espace marque CelField : les commandes de vos agents à accepter, modifier ou refuser, votre catalogue diffusé au réseau, une API documentée pour votre ERP.",
+etiquette='Marques · Laboratoires',
+h1="Les commandes de vos agents arrivent <em>chez vous</em>, prêtes à traiter",
+chapo="Une marque qui travaille avec des agents commerciaux reçoit des bons de commande par email, de formats différents, qu'il faut relire puis ressaisir. L'espace marque de CelField supprime cette étape : chaque commande prise en pharmacie par un agent relié arrive dans votre espace, ligne par ligne, et vous décidez de la suite.",
+image='capture-espace-marque.webp',
+legende='Espace marque · commandes reçues des agents, à valider (données de démonstration)',
+corps='''
+<h2>Du PDF à ressaisir à la commande à valider</h2>
+<p>Le bon de commande en pièce jointe oblige quelqu'un, chez vous, à le recopier dans votre outil de gestion. Entre la visite en pharmacie et la préparation du colis, il se passe parfois plusieurs jours, et chaque ressaisie peut introduire une erreur de référence ou de quantité. Avec l'espace marque, <strong>la commande saisie par l'agent est la commande que vous traitez</strong> : mêmes références, mêmes quantités, mêmes unités gratuites.</p>
+
+<h2>Les commandes reçues : accepter, modifier, refuser</h2>
+<p>Les commandes de vos agents se rangent dans une liste unique, filtrable par agent : à valider, acceptées, refusées, reçues pour information. Pour chacune, vous voyez la pharmacie, la date de livraison demandée, la remise moyenne et le montant, et vous pouvez l'ouvrir pour la relire.</p>
+<h3>Trois façons de recevoir, agent par agent</h3>
+<ul>
+<li><strong>Validation</strong> : la commande attend votre accord avant d'être traitée.</li>
+<li><strong>Acceptation d'office</strong> : elle entre directement, sans intervention de votre part.</li>
+<li><strong>Information</strong> : vous la voyez passer, l'agent continue de l'envoyer comme avant.</li>
+</ul>
+<h3>Une commande corrigée redescend chez l'agent</h3>
+<p>Une quantité à ajuster, une ligne à retirer : vous modifiez la commande dans votre espace, et l'agent est informé de la version retenue. Un refus lui revient de la même manière. Personne ne découvre l'écart à la livraison.</p>
+
+<h2>Votre référentiel, diffusé à tout le réseau</h2>
+<p>Produits, tarifs, packs, conditions générales de vente et opérations commerciales se tiennent à jour dans votre espace et descendent chez tous les agents reliés. C'est le principe du <a href="/catalogue-marques-laboratoires/">catalogue alimenté par les marques</a> : une rupture déclarée le matin se voit dans les tournées de l'après-midi, sans fichier à envoyer.</p>
+
+<h2>Piloter le réseau</h2>
+<p>Le tableau de bord de la marque donne le chiffre de l'année et du mois, sa <strong>répartition par agent</strong>, les meilleures pharmacies et les meilleures ventes. Chaque commande porte son statut, ce qui évite les relances par téléphone pour savoir où elle en est.</p>
+
+<h2>Le lien avec votre ERP</h2>
+<p>L'espace marque expose une <strong>API documentée</strong> : votre ERP ou votre logisticien y lit les commandes acceptées, renvoie leur statut, et peut tenir à jour le catalogue, les packs et les stocks. Une notification est émise à chaque nouvelle commande, ce qui évite d'interroger l'API en boucle. L'intégration se fait avec votre prestataire, à partir de la documentation et d'un environnement d'essai.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+<li><strong>Marques et laboratoires</strong> distribués en pharmacie et parapharmacie par des agents commerciaux.</li>
+<li><strong>Marques qui combinent agents et vendeurs salariés</strong> : les commandes passées en direct se suivent au même endroit.</li>
+<li><strong>Agents</strong> qui veulent proposer à leurs marques une transmission sans ressaisie — voir <a href="/crm-agent-commercial-multicarte/">le CRM de l'agent multicarte</a>.</li>
+</ul>
+''',
+atouts=[
+ 'Commandes des agents reçues ligne par ligne',
+ 'Accepter, modifier ou refuser',
+ 'Mode de réception réglé agent par agent',
+ 'Catalogue, packs et opérations diffusés au réseau',
+ 'Chiffre par agent et meilleures ventes',
+ 'API documentée pour votre ERP',
+],
+faq_titre="L'espace marque, en pratique",
+faq=[
+ ("Nos agents doivent-ils changer d'outil ?",
+  "Les agents qui utilisent déjà CelField ne changent rien : le lien avec votre espace se crée une fois, et leurs commandes pour votre marque vous parviennent ensuite sans autre manipulation."),
+ ("Un agent voit-il les commandes d'un autre agent ?",
+  "Non. Chaque agent travaille dans son propre espace et ne voit que ses clients et ses commandes. Seule la marque a la vue d'ensemble de son réseau."),
+ ("Peut-on brancher notre ERP ?",
+  "Oui. L'espace marque dispose d'une API documentée pour lire les commandes, renvoyer leur statut et tenir à jour le catalogue, les packs et les stocks. L'intégration se fait avec votre prestataire, sur un environnement d'essai avant la mise en service."),
+ ("Devons-nous valider chaque commande ?",
+  "C'est vous qui choisissez, agent par agent : validation préalable, acceptation d'office ou simple information."),
+ ("Quel est le tarif de l'espace marque ?",
+  "Il dépend du nombre d'agents reliés et de l'intégration souhaitée. <a href=\"/#demo\">Contactez-nous</a> pour en parler."),
+],
+voir_aussi=['catalogue-marques-laboratoires', 'crm-agent-commercial-multicarte', 'commande-marche-livraisons-echelonnees', 'logiciel-prise-de-commande-pharmacie'],
+),
+
+# ─────────────────────────────────────────────────────────────────────────────
+dict(
+slug='commande-marche-livraisons-echelonnees',
+court='Livraisons échelonnées',
+accroche="Un engagement saisi une fois, réparti sur plusieurs dates : une commande complète par livraison.",
+titre='Commandes marché et livraisons échelonnées en pharmacie | CelField',
+description="Saisissez l'engagement d'une pharmacie une fois, répartissez-le sur 2 à 6 livraisons : quantités et UG contrôlées, une commande et un bon par échéance.",
+etiquette='Marchés · Cadencement',
+h1="Un engagement, <em>plusieurs livraisons</em> : la commande se répartit toute seule",
+chapo="La pharmacie s'engage sur un volume pour la saison ou pour l'année, mais ne veut pas tout recevoir d'un coup. Dans CelField, la commande se saisit une seule fois puis se répartit sur plusieurs dates. À la validation, chaque échéance devient une commande à part entière, avec son bon et son suivi.",
+image='capture-livraisons-echelonnees.webp',
+legende='Commande échelonnée · répartition sur trois livraisons (données de démonstration)',
+corps='''
+<h2>Le tableau de répartition tenu à côté</h2>
+<p>Sans outil, un marché se gère dans un tableur : le total négocié d'un côté, les livraisons de l'autre, et une colonne de contrôle que l'on espère juste. Puis il faut ressaisir chaque échéance le moment venu, sans oublier les unités gratuites. <strong>CelField intègre cette répartition à la prise de commande</strong>.</p>
+
+<h2>Saisir une fois</h2>
+<p>La commande se compose comme d'habitude : catalogue, quantités, remises et unités gratuites du client. Un interrupteur « Cadence » la transforme en commande échelonnée, sur <strong>deux à six livraisons</strong>.</p>
+
+<h2>Répartir date par date</h2>
+<p>Le récapitulatif devient une grille : une ligne par produit, une colonne par livraison. Vous fixez la date de chaque échéance et vous y placez les quantités.</p>
+<h3>Un contrôle ligne par ligne</h3>
+<p>Pour chaque produit, CelField affiche ce qu'il <strong>reste à placer</strong>. Tant que la répartition ne boucle pas — quantités comme unités gratuites —, la ligne le signale. Le total hors taxes de chaque livraison s'affiche au pied de la grille.</p>
+<h3>Le colisage respecté</h3>
+<p>Avec le respect du PCB, les quantités de chaque livraison s'arrondissent au colis ; le multiple à viser est rappelé sur chaque ligne. Les unités gratuites, elles, ne sont jamais arrondies.</p>
+<h3>Les packs</h3>
+<p>Un pack ne se découpe pas : il part en totalité sur la première livraison, et CelField le rappelle avant la validation.</p>
+
+<h2>Une commande complète par échéance</h2>
+<p>À la validation, CelField crée <strong>une commande par date de livraison</strong>. Chacune a son numéro, son bon de commande PDF, son envoi et son <a href="/logiciel-prise-de-commande-pharmacie/">suivi de remise</a>. La marque ou le dépositaire reçoit des commandes ordinaires, datées, qu'il traite sans consigne particulière.</p>
+
+<h2>Dans les chiffres</h2>
+<p>Chaque livraison étant une commande datée, son chiffre d'affaires se classe dans le mois où elle est livrée. L'historique de la pharmacie montre les échéances passées et celles à venir, ce qui évite de proposer deux fois le même engagement.</p>
+
+<h2>Précommandes</h2>
+<p>Une collection saisonnière ou une nouveauté commandée à l'avance se marque comme <strong>précommande</strong> : un repère la distingue dans les listes de commandes, pour l'agent comme pour ceux qui la traitent.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+<li><strong>Agents commerciaux</strong> qui négocient des engagements annuels ou saisonniers avec les officines.</li>
+<li><strong>Marques de solaires, de compléments alimentaires ou de cosmétique</strong> dont les ventes suivent un calendrier — voir CelField pour <a href="/complements-alimentaires/">les compléments alimentaires</a> et <a href="/cosmetique-beaute/">la cosmétique</a>.</li>
+</ul>
+''',
+atouts=[
+ 'Une seule saisie pour tout le marché',
+ 'De deux à six livraisons',
+ 'Contrôle du reste à placer, UG comprises',
+ 'Colisage respecté à chaque livraison',
+ 'Une commande, un bon et un suivi par échéance',
+ "Chiffre d'affaires classé au mois de livraison",
+],
+faq_titre='Les livraisons échelonnées, en pratique',
+faq=[
+ ("Sur combien de livraisons peut-on répartir une commande ?",
+  "De deux à six. Vous choisissez le nombre de livraisons et la date de chacune."),
+ ("Que se passe-t-il si la répartition ne correspond pas au total ?",
+  "CelField affiche, pour chaque produit, ce qu'il reste à placer, quantités et unités gratuites comprises. L'écart se voit avant la validation."),
+ ("Comment la marque reçoit-elle les échéances ?",
+  "Comme des commandes ordinaires : une commande par date de livraison, chacune avec son bon PDF, son envoi et son suivi de remise."),
+ ("Et les packs ?",
+  "Un pack ne se découpe pas : il est placé en totalité sur la première livraison."),
+ ("Comment le chiffre d'affaires d'un marché est-il compté ?",
+  "Chaque livraison est une commande datée : son chiffre d'affaires est classé dans le mois où elle est livrée."),
+],
+voir_aussi=['logiciel-prise-de-commande-pharmacie', 'espace-marque-laboratoire', 'catalogue-marques-laboratoires', 'complements-alimentaires'],
+),
+
+# ─────────────────────────────────────────────────────────────────────────────
+dict(
+slug='agence-commerciale-multi-societe',
+court='Agences multi-société',
+accroche="Deux sociétés, une seule équipe : chaque marque part sous la bonne identité, sans y penser.",
+titre='CRM pour agence commerciale : plusieurs sociétés, une seule équipe | CelField',
+description="CelField pour les agences commerciales : une société par marque, numérotation et en-tête propres, rapports par société, rôle assistante, sous-agences.",
+etiquette='Agences · Organisation',
+h1="Plusieurs sociétés, <em>une seule équipe</em>, un seul outil",
+chapo="Une agence commerciale porte souvent deux entités juridiques, avec les mêmes commerciaux et les mêmes pharmacies. CelField rattache chaque marque à sa société : le bon de commande part sous la bonne identité et les chiffres se lisent société par société, sans que le commercial ait à s'en occuper. L'option multi-société est en cours de déploiement.",
+image='capture-rapports-societe.webp',
+legende="Rapports · chiffres limités aux marques d'une société (données de démonstration)",
+corps='''
+<h2>Deux sociétés, et souvent deux outils</h2>
+<p>Quand une agence a deux structures, la tentation est de tout dédoubler : deux fichiers clients, deux séries de bons, deux tableaux de chiffres. Les commerciaux saisissent en double et personne n'a la vue d'ensemble. <strong>CelField garde une seule base</strong> — pharmacies, visites, historique — et ne sépare que ce qui doit l'être.</p>
+
+<h2>Une société par marque <span style="font-size:.6em;font-weight:700;opacity:.7">· en déploiement</span></h2>
+<p>Chaque marque est rattachée à une société de l'agence. À partir de là, tout suit :</p>
+<ul>
+<li><strong>la numérotation</strong> des commandes, avec un préfixe propre à la société ;</li>
+<li><strong>l'en-tête et le logo</strong> du bon de commande PDF ;</li>
+<li><strong>l'expéditeur</strong> de l'email qui porte le bon.</li>
+</ul>
+<p>Le commercial choisit la marque, comme d'habitude. Il n'a pas à se demander sous quelle société il travaille.</p>
+<h3>Une adresse par société, ou l'adresse habituelle</h3>
+<p>Selon l'organisation, chaque société peut exiger une adresse d'envoi propre pour chaque commercial, ou laisser les commandes partir de son adresse habituelle. Sur le bon PDF, la société peut afficher un contact générique et masquer l'adresse personnelle du commercial.</p>
+<h3>Les chiffres, société par société</h3>
+<p>Les rapports et les exports se limitent d'un geste aux marques d'une société : chiffre d'affaires, commandes, clients actifs, détail mensuel. La vue « toutes sociétés » reste disponible pour piloter l'agence dans son ensemble.</p>
+
+<h2>Chacun son secteur, marque par marque</h2>
+<p>Sur une même pharmacie, deux commerciaux peuvent suivre des marques différentes. Avec le <strong>secteur par marque</strong>, chacun voit ses marques, ses commandes et son chiffre chez ce client, sans empiéter sur le portefeuille de l'autre.</p>
+
+<h2>Le travail d'équipe</h2>
+<h3>Le rôle assistante</h3>
+<p>L'assistante saisit les commandes pour le compte des commerciaux — celles reçues par téléphone, par email ou sur un bon de la pharmacie, avec l'aide de la <a href="/lecture-ia-bon-de-commande/">lecture IA</a> si l'option est active. L'agence peut demander qu'un administrateur valide chaque commande avant son envoi. La commande reste attribuée au bon commercial, pour le chiffre comme pour les commissions.</p>
+<h3>Administrateur et commerciaux</h3>
+<p>L'administrateur voit toute l'activité de l'agence. Chaque commercial voit son portefeuille, ses commandes et ses comptes rendus de visite.</p>
+
+<h2>Les sous-agences</h2>
+<p>Une marque peut être confiée à un autre agent, sur un territoire ou pour une période. Ses commandes reviennent à l'agence, qui les valide et les envoie à la marque : celle-ci garde un seul interlocuteur.</p>
+
+<h2>Pour qui ?</h2>
+<ul>
+<li><strong>Agences commerciales</strong> de plusieurs commerciaux, avec ou sans assistante.</li>
+<li><strong>Structures à deux sociétés</strong> qui partagent une équipe et un fichier de pharmacies.</li>
+<li><strong>Agents</strong> qui s'appuient sur des sous-agents — voir <a href="/crm-agent-commercial-multicarte/">le CRM de l'agent multicarte</a>.</li>
+</ul>
+''',
+atouts=[
+ 'Une société par marque (en déploiement)',
+ 'Numérotation, logo et expéditeur par société',
+ 'Rapports et exports filtrés par société',
+ 'Secteur par marque sur une même pharmacie',
+ 'Rôle assistante avec validation avant envoi',
+ 'Sous-agences reliées',
+],
+faq_titre="CelField pour les agences, en pratique",
+faq=[
+ ("L'option multi-société est-elle disponible ?",
+  "Elle est en cours de déploiement. <a href=\"/#demo\">Contactez-nous</a> pour connaître le calendrier et voir si elle correspond à votre organisation."),
+ ("Faut-il créer deux adresses email par commercial ?",
+  "Non, c'est un réglage par société : soit une adresse propre à la société est exigée pour chaque commercial, soit les commandes partent de son adresse habituelle."),
+ ("Les pharmacies sont-elles saisies deux fois ?",
+  "Non. Le fichier des pharmacies est commun aux sociétés de l'agence ; seules les marques sont rattachées à l'une ou à l'autre."),
+ ("Une assistante peut-elle envoyer une commande à la place d'un commercial ?",
+  "Oui. Elle saisit pour le compte du commercial, et l'agence peut exiger la validation d'un administrateur avant l'envoi. La commande reste attribuée au commercial."),
+ ("Combien coûte un poste supplémentaire ?",
+  "40 € HT par mois pour le premier poste, 15 € HT par mois par poste complémentaire. Le détail est sur <a href=\"/#tarifs\">la page des tarifs</a>."),
+],
+voir_aussi=['crm-agent-commercial-multicarte', 'espace-marque-laboratoire', 'logiciel-prise-de-commande-pharmacie', 'lecture-ia-bon-de-commande'],
+),
 ]
 
 # Colonnes du pied de page
 GROUPES = [
     ('Fonctions', ['prise-de-commande-hors-ligne', 'lecture-ia-bon-de-commande',
-                   'crm-agent-commercial-multicarte', 'catalogue-marques-laboratoires']),
+                   'crm-agent-commercial-multicarte', 'catalogue-marques-laboratoires',
+                   'commande-marche-livraisons-echelonnees', 'espace-marque-laboratoire',
+                   'agence-commerciale-multi-societe']),
     ('Secteurs', ['logiciel-prise-de-commande-pharmacie', 'parapharmacie',
                   'cosmetique-beaute', 'complements-alimentaires']),
 ]

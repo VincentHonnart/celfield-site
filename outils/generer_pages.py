@@ -40,6 +40,8 @@ IMAGES = {  # nom -> (largeur, hauteur, texte alternatif)
     'capture-trade.webp': (1360, 850, 'Calendrier des opérations commerciales dans CelField'),
     'capture-lecture-ia.webp': (1360, 476, "Dépôt d'un bon de commande pour lecture par l'IA dans CelField"),
     'capture-espace-marque.webp': (1360, 850, 'Espace marque CelField : commandes reçues des agents'),
+    'capture-livraisons-echelonnees.webp': (1360, 850, 'Commande échelonnée CelField : répartition sur plusieurs livraisons'),
+    'capture-rapports-societe.webp': (1360, 850, "Rapports CelField filtrés sur les marques d'une société"),
     'capture-espace-marque-bord.webp': (1360, 850, 'Espace marque CelField : tableau de bord et commandes des agents'),
 }
 
